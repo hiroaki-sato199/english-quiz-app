@@ -5528,6 +5528,16 @@
     ]
   },
   {
+    "id": 693,
+    "page": "111",
+    "jp": "彼のぞっとするような言葉で彼女の恐怖は増した",
+    "en": "His chilling words (①) (②) her fear",
+    "answers": [
+      "added",
+      "to"
+    ]
+  },
+  {
     "id": 570,
     "page": "99",
     "jp": "シチューを小分けにする",
@@ -6732,16 +6742,6 @@
     "answers": [
       "note",
       "that"
-    ]
-  },
-  {
-    "id": 693,
-    "page": "111",
-    "jp": "彼のぞっとするような言葉で彼女の恐怖は増した",
-    "en": "His chilling words (①) (②) her fear",
-    "answers": [
-      "added",
-      "to"
     ]
   },
   {
